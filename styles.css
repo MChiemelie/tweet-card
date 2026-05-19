@@ -1,70 +1,83 @@
-@import url('https://fonts.googleapis.com/css2?family=Finlandica+Text:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Finlandica+Text:ital,wght@0,100..900;1,100..900&display=swap");
 
-:root{
-    --blue: rgb(50, 197, 255);
-    --green: rgb(25, 185, 25);
-    --red: rgb(211, 76, 105);
+:root {
+  --blue: rgb(50, 197, 255);
+  --green: rgb(25, 185, 25);
+  --red: rgb(211, 76, 105);
+  color-scheme: light dark;
 }
 
-body{
-    background-color: black; 
-    color: white;
-    font-family: "Finlandica Text", sans-serif;
+body {
+  font-family: "Finlandica Text", sans-serif;
 }
 
 aside > img {
-    width: 50px;
-    height: 50px;
-    border-radius: 25px;
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
 }
 
 a {
-    color: white;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
-main > img{
-    width: 400px;
-    border-radius: 12px;
+main > img {
+  width: 400px;
+  border-radius: 12px;
 }
 
-h2{
-    font-weight: bold;
-    font-size: 16px;
+h2 {
+  font-weight: bold;
+  font-size: 16px;
 }
 
 p {
-    font-size: 14px;
+  font-size: 14px;
 }
 
-article{
-    width: 50%;
+article {
+  width: 50%;
 }
 
-h2:hover{
-    text-decoration: underline;
+h2:hover {
+  text-decoration: underline;
 }
 
 #comments:hover {
-    color: var(--blue);
+  color: var(--blue);
 }
 
 #retweets:hover {
-    color: var(--green);
+  color: var(--green);
 }
 
 #likes:hover {
-    color:var(--red);
+  color: var(--red);
 }
 
 #stats:hover {
-    color: var(--blue);
+  color: var(--blue);
 }
 
 #bookmark:hover {
-    color:var(--blue);
+  color: var(--blue);
 }
 
 #share:hover {
-    color: var(--blue);
+  color: var(--blue);
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    color: black;
+    background-color: white;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: white;
+    background-color: black;
+  }
 }
