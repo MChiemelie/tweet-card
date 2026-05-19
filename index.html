@@ -1,13 +1,14 @@
 <html>
-  <head>
-    <title>Tweet Card</title>
-  </head>
-  <body>
+
+<head>
+  <title>Tweet Card</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <article>
     <aside>
-      <img
-        src="https://avatars.githubusercontent.com/u/95177402?v=4"
-        alt="A profile image of Chiemelie"
-      />
+      <img src="https://avatars.githubusercontent.com/u/95177402?v=4" alt="A profile image of Chiemelie" />
     </aside>
     <header>
       <h2>Chiemelie</h2>
@@ -23,114 +24,68 @@
       <img src="/images/tweet-image.png" alt="" />
     </main>
     <footer>
-      <span>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          class="lucide lucide-message-circle-icon lucide-message-circle"
-        >
+      <span id="comments">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-message-circle-icon lucide-message-circle">
           <path
-            d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
-          />
+            d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
         </svg>
-        <small>235</small> </span
-      ><span>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          class="lucide lucide-repeat2-icon lucide-repeat-2"
-        >
+        <small>235</small>
+      </span>
+
+      <span id="retweets">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-repeat2-icon lucide-repeat-2">
           <path d="m2 9 3-3 3 3" />
           <path d="M13 18H7a2 2 0 0 1-2-2V6" />
           <path d="m22 15-3 3-3-3" />
           <path d="M11 6h6a2 2 0 0 1 2 2v10" />
         </svg>
-        <small>146</small> </span
-      ><span>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          class="lucide lucide-heart-icon lucide-heart"
-        >
+        <small>146</small>
+      </span>
+
+      <span id="likes">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-heart-icon lucide-heart">
           <path
-            d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
-          />
+            d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
         </svg>
-        <small>449</small> </span
-      ><span>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          class="lucide lucide-chart-no-axes-column-icon lucide-chart-no-axes-column"
-        >
+        <small>449</small>
+      </span>
+
+      <span id="stats">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-chart-no-axes-column-icon lucide-chart-no-axes-column">
           <path d="M5 21v-6" />
           <path d="M12 21V3" />
           <path d="M19 21V9" />
         </svg>
         <small>2348</small>
       </span>
+
       <span>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          class="lucide lucide-bookmark-icon lucide-bookmark"
-        >
+        <svg  id="bookmark"xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-bookmark-icon lucide-bookmark">
           <path
-            d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
-          />
+            d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z" />
         </svg>
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          class="lucide lucide-share-icon lucide-share"
-        >
+        <svg id="share" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-share-icon lucide-share">
           <path d="M12 2v13" />
           <path d="m16 6-4-4-4 4" />
           <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
         </svg>
       </span>
     </footer>
-  </body>
+  </article>
+
+
+</body>
+
 </html>

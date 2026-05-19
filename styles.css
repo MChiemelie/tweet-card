@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Finlandica+Text:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --blue: rgb(50, 197, 255);
+    --green: rgb(25, 185, 25);
+    --red: rgb(211, 76, 105);
+}
+
+body{
+    background-color: black; 
+    color: white;
+    font-family: "Finlandica Text", sans-serif;
+}
+
+aside > img {
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+main > img{
+    width: 400px;
+    border-radius: 12px;
+}
+
+h2{
+    font-weight: bold;
+    font-size: 16px;
+}
+
+p {
+    font-size: 14px;
+}
+
+article{
+    width: 50%;
+}
+
+h2:hover{
+    text-decoration: underline;
+}
+
+#comments:hover {
+    color: var(--blue);
+}
+
+#retweets:hover {
+    color: var(--green);
+}
+
+#likes:hover {
+    color:var(--red);
+}
+
+#stats:hover {
+    color: var(--blue);
+}
+
+#bookmark:hover {
+    color:var(--blue);
+}
+
+#share:hover {
+    color: var(--blue);
+}
